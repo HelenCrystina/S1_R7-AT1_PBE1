@@ -1,0 +1,262 @@
+type: collection.insomnia.rest/5.0
+name: loja
+meta:
+  id: wrk_3f5dad0f352243e59b91e5310701d1ea
+  created: 1761310650547
+  modified: 1761310650547
+  description: ""
+collection:
+  - name: Produtos
+    meta:
+      id: fld_6301f5c3ce614981b92f87bc57a99340
+      created: 1761310895177
+      modified: 1761310895177
+      sortKey: -1761310895177
+      description: ""
+    children:
+      - url: http://localhost:8000/produtos
+        name: listar produtos
+        meta:
+          id: req_6506377730304b8b9a85bde83c88c3b5
+          created: 1761310899151
+          modified: 1762435864758
+          isPrivate: false
+          description: ""
+          sortKey: -1761310906702
+        method: GET
+        parameters:
+          - id: pair_8ef67034fed64f88845332258eb3c4b6
+            name: idProduto
+            value: "4"
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos
+        name: inserir produtos
+        meta:
+          id: req_66b27499609d44dabf5d435bfa8c7013
+          created: 1761314749460
+          modified: 1762511862557
+          isPrivate: false
+          description: ""
+          sortKey: -1761309004610.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"descricao": "Café",
+            	"valor": 5.99
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos/3
+        name: altera produtos
+        meta:
+          id: req_b21ea4817be04071a3ec00734037d19b
+          created: 1762429632986
+          modified: 1762430491196
+          isPrivate: false
+          description: ""
+          sortKey: -1761307102519
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"descricao": "Salgado",
+            	"valor": 6.99
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos/3
+        name: deleta produtos
+        meta:
+          id: req_2f5b95ece16f451c86da111619abd290
+          created: 1762432820086
+          modified: 1762432828470
+          isPrivate: false
+          description: ""
+          sortKey: -1761306468488.5
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Clientes
+    meta:
+      id: fld_b8b02f8e88c94e5a8ec20f97b74b9562
+      created: 1762436183110
+      modified: 1762436183110
+      sortKey: -1762436183110
+      description: ""
+    children:
+      - url: http://localhost:8000/clientes
+        name: listar clientes
+        meta:
+          id: req_ef7cc1cc07c24e4bb7e6111b73f2e6b0
+          created: 1762511876026
+          modified: 1762511922399
+          isPrivate: false
+          description: ""
+          sortKey: -1762511905220
+        method: GET
+        parameters:
+          - id: pair_8ef67034fed64f88845332258eb3c4b6
+            name: idProduto
+            value: "4"
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/clientes
+        name: inserir clientes
+        meta:
+          id: req_a303ce30041a420e86aeaa31dd829d63
+          created: 1762511884926
+          modified: 1762517603171
+          isPrivate: false
+          description: ""
+          sortKey: -1762511905120
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Helen",
+            	"cpf": 55303165816
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/clientes/2
+        name: altera clientes
+        meta:
+          id: req_36b2dca657774ea39c8611006f12f806
+          created: 1762511892774
+          modified: 1762517764290
+          isPrivate: false
+          description: ""
+          sortKey: -1762511905170
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"cpf": 55303165816
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/clientes/61
+        name: deleta clientes
+        meta:
+          id: req_c294876057e04ede9a43b14880441784
+          created: 1762513666062
+          modified: 1762517643729
+          isPrivate: false
+          description: ""
+          sortKey: -1762511905020
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_8528cd0f166b2be1c8396e7128ffe4ed2387f337
+    created: 1761310650555
+    modified: 1761310650555
+environments:
+  name: Base Environment
+  meta:
+    id: env_8528cd0f166b2be1c8396e7128ffe4ed2387f337
+    created: 1761310650550
+    modified: 1761310650550
+    isPrivate: false
